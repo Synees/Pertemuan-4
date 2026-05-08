@@ -29,7 +29,7 @@ btnTambah.addEventListener("click", function (){
 
     // Tambahkan tombol edit
     const btnEdit = document.createElement("button");
-    btnEdit.innerHTML = "Edit";
+    btnEdit.innerHTML = "Edit task";
     btnEdit.addEventListener("click",function (){
         let hasilEdit = prompt("Edit task anda", span.innerHTML);
 

@@ -32,3 +32,8 @@ h3{ text-align: center;
     border: none;
     color:white; /* Warna teks putih */
 }
+
+#listTugas{
+    list-style-type: none;
+    padding-left: 0;
+}
