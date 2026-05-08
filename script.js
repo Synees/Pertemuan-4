@@ -49,6 +49,9 @@ btnTambah.addEventListener("click", function (){
         if (btnStatus.innerHTML === "Progress"){
             btnStatus.innerHTML = "Done";
             span.style.textDecoration = "line-through";
+        } else {
+            btnStatus.innerHTML = "Progress";
+            span.style.textDecoration = "none";
         }});
 
 
