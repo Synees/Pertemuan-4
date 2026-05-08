@@ -1,6 +1,7 @@
 const inputValue = document.getElementById("inputTask");
 const btnTambah = document.getElementById("btnTambahToDo");
 const daftarTugas = document.getElementById("listTugas");
+const dateTask = document.getElementById("dateTask");
 
 btnTambah.addEventListener("click", function (){
 
