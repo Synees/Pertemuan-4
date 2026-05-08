@@ -37,12 +37,17 @@ btnTambah.addEventListener("click", function (){
         {
             span.innerHTML = hasilEdit;
         }
-        
+
     });
+
+    const btnStatus = document.createElement("button");
+    btnStatus.innerHTML = "Progress";
+
     
     listbaru.appendChild(span);
-    listbaru.appendChild(btnHapus);
+    listbaru.appendChild(btnStatus);
     listbaru.appendChild(btnEdit);
+    listbaru.appendChild(btnHapus);
 
     daftarTugas.appendChild(listbaru);
 
