@@ -33,7 +33,25 @@ h3{ text-align: center;
     color:white; /* Warna teks putih */
 }
 
+/* Menghilangkan titik bawaan pada list */
 #listTugas{
     list-style-type: none;
     padding-left: 0;
+}
+
+/* Merapikan layout daftar tugas */
+#listTugas li {
+    display: flex;
+    align-items: center; 
+    gap: 10px; /* Jarak antara teks dan tombol */
+    margin-bottom: 1px;
+    background-color: darkblue;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+/* Memperluas teks supaya tombol ke kanan */
+#listTugas li span {
+    flex: 1;
+    color: white;
 }
