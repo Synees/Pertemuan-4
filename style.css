@@ -64,3 +64,7 @@ h3{ text-align: center;
     color: black;
     cursor: pointer; /* Kursor berubah */
 }
+
+#listTugas button:nth-of-type(1) { /* Menunjuk tombol pertama itu adlah progress */
+    background-color: grey;
+}
