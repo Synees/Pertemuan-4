@@ -15,19 +15,29 @@ btnTambah.addEventListener("click", function (){
         return;
     }
 
+    // Membuat elemen baru untuk tugas
     const listbaru = document.createElement("li");
     const span = document.createElement("span");
     span.innerHTML = inputValue.value + " - " + dateTask.value;
 
+    // Tambahkan tombol hapus
     const btnHapus = document.createElement("button");
     btnHapus.innerHTML = "Hapus";
     btnHapus.addEventListener("click", function (){
         daftarTugas.removeChild(listbaru);
     });
+
+    // Tambahkan tombol edit
+    const btnEdit = document.createElement("button");
+    btnEdit.innerHTML = "Edit";
+    btnEdit.addEventListener("click",function (){
+        let hasilEdit = prompt("Edit task anda", span.innerHTML);
+    });
     
     listbaru.appendChild(span);
     listbaru.appendChild(btnHapus);
-    
+    listbaru.appendChild(btnEdit);
+
     daftarTugas.appendChild(listbaru);
 
     inputValue.value = "";
