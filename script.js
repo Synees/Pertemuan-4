@@ -10,6 +10,11 @@ btnTambah.addEventListener("click", function (){
         return;
     }
 
+    if(dateTask.value === ""){
+        alert("Tanggal tidak boleh kosong");
+        return;
+    }
+
     const listbaru = document.createElement("li");
     const span = document.createElement("span");
     span.innerHTML = inputValue.value;
