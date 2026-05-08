@@ -32,6 +32,12 @@ btnTambah.addEventListener("click", function (){
     btnEdit.innerHTML = "Edit";
     btnEdit.addEventListener("click",function (){
         let hasilEdit = prompt("Edit task anda", span.innerHTML);
+
+        if (hasilEdit !== null && hasilEdit !== "" )
+        {
+            span.innerHTML = hasilEdit;
+        }
+        
     });
     
     listbaru.appendChild(span);
