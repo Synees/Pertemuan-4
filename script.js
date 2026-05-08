@@ -44,6 +44,14 @@ btnTambah.addEventListener("click", function (){
     btnStatus.innerHTML = "Progress";
 
     
+
+    btnStatus.addEventListener("click", function (){
+        if (btnStatus.innerHTML === "Progress"){
+            btnStatus.innerHTML = "Done";
+            span.style.textDecoration = "line-through";
+        }});
+
+
     listbaru.appendChild(span);
     listbaru.appendChild(btnStatus);
     listbaru.appendChild(btnEdit);
