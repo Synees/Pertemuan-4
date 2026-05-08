@@ -27,7 +27,6 @@ btnTambah.addEventListener("click", function (){
         daftarTugas.removeChild(listbaru);
     });
 
-    // Tambahkan tombol edit
     const btnEdit = document.createElement("button");
     btnEdit.innerHTML = "Edit task";
     btnEdit.addEventListener("click",function (){

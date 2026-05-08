@@ -73,12 +73,12 @@ h3{ text-align: center;
     background-color: green;
 }
 
-#listTugas button:nth-of-type(2) { 
+#listTugas button:nth-of-type(2) { /* Menunjuk tombol kedua itu adalah edit */
     background-color: #ffc107;
     color: black; 
 }
 
-#listTugas button:nth-of-type(3) { 
+#listTugas button:nth-of-type(3) { /* Menunjuk tombol ketiga itu adalah hapus */
     background-color: red;
 }
 
