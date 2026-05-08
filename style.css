@@ -6,8 +6,9 @@ body{
 
 .card{
     background-color: navy;
-    padding: 20px;
+    padding: 30px;
     border-radius: 10px;
+    max-width: 600px;
 }
 
 h1{
@@ -33,7 +34,7 @@ h3{ text-align: center;
     background-color: green;
     border: none;
     cursor: pointer;
-    color:white; /* Warna teks putih */
+    color:white; 
 }
 
 /* Menghilangkan titik bawaan pada list */
