@@ -6,7 +6,7 @@ const dateTask = document.getElementById("dateTask");
 btnTambah.addEventListener("click", function (){
 
     if(inputValue.value === ""){
-        alert("Tidak boleh kosong");
+        alert("Task tidak boleh kosong");
         return;
     }
 
@@ -17,11 +17,20 @@ btnTambah.addEventListener("click", function (){
 
     const listbaru = document.createElement("li");
     const span = document.createElement("span");
-    span.innerHTML = inputValue.value;
+    span.innerHTML = inputValue.value + " - " + dateTask.value;
+
+    const btnHapus = document.createElement("button");
+    btnHapus.innerHTML = "Hapus";
+    btnHapus.addEventListener("click", function (){
+        daftarTugas.removeChild(listbaru);
+    });
     
     listbaru.appendChild(span);
+    listbaru.appendChild(btnHapus);
+    
     daftarTugas.appendChild(listbaru);
 
     inputValue.value = "";
+    dateTask.value = "";
 
 });
